@@ -2,11 +2,7 @@
 
 ## **I IDENTIFY.I LEARN. I PRACTICE. I APPLY.SECTOR.**
 
-Medellín, Colombia📞 \+57 (604) 239 5969  📞: \+57 (301) 424 2345
-
- ✉️ [HugoAngelM@gmail.com](mailto:HugoAngelM@gmail.com)   ![][image1] [www\.linkedin.com/in/hugoangel/](https://www.linkedin.com/in/hugoangel/)  🌐 [www\.hugoangel.co](https://www.hugoangel.co)
-
-# **PROFESSIONAL PROFILE**
+Medellín, Colombia📞 
 
 *I not only adapt to change, I contribute with my team so that we can generate it*. 
 
@@ -92,22 +88,6 @@ Member *for this purpose* of interdisciplinary innovation teams for special proj
 * Provide technical support and troubleshooting related to the network.  
 * Collaborate with cross-functional teams to develop customized solutions for clients.
 
-# **LANGUAGES**
-
-Spanish (native), English (business fluent), French (basic)
-
-# **VOLUNTEERING**
-
-**FCCLI- La Inmaculada Foundation. Medellín,**Jan 2008 \- Jul 2019  
-Member of the Board of Directors of an organization dedicated to the education of vulnerable youth.  
-**San Ignacio de Loyola School \- Medellín.**Feb 2014 \- Dic 2014  
-Member of the Parents' Council Board  
-**Tertul(IA) EAFIT University Medellín**\- Aug 2024 \- Present  
-Think Tank for analysis and discussion of advances, problems and applications of AI
-
-# **REFERENCES**
-
-Available upon request.
 
 [image1]: <data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAADAFBMVEUbHB3///8AAADi4uIYGRqjo6PDxMQgISLX19ft7e7o6OgmJyjQ0NCtra4ZGhv8/PwSExT19fUICgwPEBI5OjtTVFRLS0xcXV1+f3+7u7tvb2+amprU1NRqamuLi4yHh4czNDWTk5O+vr9GR0h1dXYqKyxiYmM3ODmpqqoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA0LsDGAAAAQElEQVR4XmNkZGJABjwoPBgQRuYwgtF/hADQBFYEDxsAqmf7zfCfEcL7D9aCBJiQBf7/x6KCgSwBwoAR6iQ4AABg8wc6dL3mcwAAAABJRU5ErkJggg==>
 
